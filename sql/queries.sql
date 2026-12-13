@@ -83,3 +83,18 @@ WITH order_summary AS (
 SELECT *
 FROM order_summary
 ORDER BY total_orders DESC;
+-- 9. Top 10 Sellers by Sales (JOIN)
+SELECT
+    oi.seller_id,
+    COUNT(DISTINCT oi.order_id) AS total_orders,
+    COUNT(oi.order_item_id) AS total_items_sold,
+    ROUND(SUM(oi.price), 2) AS total_sales,
+    ROUND(AVG(oi.price), 2) AS avg_item_price
+FROM order_items oi
+JOIN cleaned_orders co
+    ON oi.order_id = co.order_id
+JOIN sellers s
+    ON oi.seller_id = s.seller_id
+GROUP BY oi.seller_id
+ORDER BY total_sales DESC
+LIMIT 10;
