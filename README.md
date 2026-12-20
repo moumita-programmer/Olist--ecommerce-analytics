@@ -85,6 +85,8 @@ The dashboard files are maintained in the `dashboard/` folder.
 
 ## Repository Structure
 
+
+```text
 Olist--ecommerce-analytics/
 │
 ├── data/
@@ -124,3 +126,4 @@ Olist--ecommerce-analytics/
 ├── .gitignore
 ├── README.md
 └── Copy_of_Olist_Analysis.ipynb
+```
