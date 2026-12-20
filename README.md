@@ -85,9 +85,42 @@ The dashboard files are maintained in the `dashboard/` folder.
 
 ## Repository Structure
 
-```text
 Olist--ecommerce-analytics/
 │
 ├── data/
 │   ├── olist_clean.zip
-│   └
+│   └── README.md
+│
+├── notebooks/
+│   ├── Olist_Analysis.ipynb
+│   ├── phase_03_data_cleaning_report.md
+│   ├── phase_04_eda_report.md
+│   ├── phase_07_business_insights.md
+│   └── README.md
+│
+├── sql/
+│   ├── queries.sql
+│   ├── SQL_Analysis_Report.md
+│   ├── seller_performance.csv
+│   ├── monthly_revenue.csv
+│   ├── top_categories.csv
+│   ├── top_states.csv
+│   ├── delivery_analysis.csv
+│   ├── payment_analysis.csv
+│   ├── review_analysis.csv
+│   └── README.md
+│
+├── dashboard/
+│   ├── dashboard.html
+│   └── README.md
+│
+├── images/
+│   └── README.md
+│
+├── src/
+│   └── README.md
+│
+├── requirements.txt
+├── .gitignore
+├── README.md
+└── Copy_of_Olist_Analysis.ipynb
