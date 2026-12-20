@@ -1,50 +1,93 @@
 # Olist E-Commerce Analytics
 
-A data analysis project using the Brazilian Olist e-commerce dataset to explore sales, orders, customer reviews, delivery performance and seller activity.
+**Exploring sales, customer behaviour, delivery performance and seller activity through data analysis.**
 
-## About the Project
+## Project Overview
 
-I worked on this project to understand how an e-commerce business performs using real-world transactional data. The main goal was to explore the dataset, clean the data, run SQL queries and identify useful business patterns.
+This project focuses on analysing the Brazilian Olist e-commerce dataset to understand different aspects of an online retail business.
+
+I used Python and SQL to clean and explore the data, examine sales patterns, study delivery performance, and analyse customer reviews and seller activity.
+
+The idea behind this project was to work with a real-world dataset and practise how data can be used to answer practical business questions.
+
+## Project Objectives
+
+- Understand overall order and sales performance.
+- Explore monthly revenue trends.
+- Identify popular product categories and customer locations.
+- Examine delivery delays and order status.
+- Analyse payment methods and customer review scores.
+- Compare seller performance using SQL joins.
 
 ## Dataset
 
-- Brazilian E-Commerce Public Dataset by Olist
-- 99,441 orders in the cleaned dataset
-- Additional order-item and seller tables used for seller analysis
+**Source:** Brazilian E-Commerce Public Dataset by Olist
 
-## Tools Used
+The project uses the cleaned dataset containing **99,441 order records**, along with separate order-item and seller tables for additional SQL analysis.
 
-- Python
-- Pandas
-- SQLite
-- SQL
-- Matplotlib / Seaborn
-- Jupyter Notebook
+The original dataset contains information about orders, customers, products, sellers, payments, reviews and deliveries.
 
-## Analysis Covered
+## Tools & Technologies
 
-- Data cleaning and preparation
-- Exploratory data analysis
+| Tool | Purpose |
+|---|---|
+| Python | Data analysis |
+| Pandas | Data cleaning and manipulation |
+| SQLite | Database management |
+| SQL | Querying and analysis |
+| Matplotlib & Seaborn | Data visualization |
+| Jupyter Notebook | Analysis workflow |
+
+## Analysis Performed
+
+### 1. Data Preparation
+- Loaded and inspected the dataset.
+- Checked data structure and missing values.
+- Prepared a cleaned dataset for analysis.
+
+### 2. Exploratory Data Analysis
+- Examined order and sales patterns.
+- Analysed monthly revenue.
+- Explored product categories and customer states.
+- Investigated delivery performance and customer reviews.
+
+### 3. SQL Analysis
+Used SQLite to answer business-related questions through SQL queries, including:
+
 - Monthly revenue analysis
-- Top product categories and customer states
-- Order status and delivery analysis
+- Top-performing product categories
+- Sales by customer state
+- Order status analysis
 - Payment method analysis
-- Customer review analysis
-- Seller performance using SQL JOINs
+- Delivery performance
+- Review score analysis
+- Seller performance using JOIN operations
 
-## Project Structure
+## Seller Performance Analysis
 
-- `data/` – Dataset files and data notes
-- `notebooks/` – Analysis notebook and reports
-- `sql/` – SQL queries and exported analysis results
-- `dashboard/` – Dashboard files
-- `images/` – Project images
-- `src/` – Source code
+One part of the project involved joining the order-item, seller and cleaned order tables.
 
-## What I Learned
+The analysis calculated:
+- Number of distinct orders per seller
+- Total items sold
+- Total sales value
+- Average item price
 
-Through this project, I practised working with a real e-commerce dataset, cleaning data with Pandas, writing SQL queries, joining related tables and interpreting analysis results.
+The query was used to identify the top 10 sellers by total sales.
 
-## Project Repository
+## Dashboard Preview
 
-[View the project on GitHub](https://github.com/moumita-programmer/Olist--ecommerce-analytics)
+The dashboard files are maintained in the `dashboard/` folder.
+
+**Dashboard screenshot:** Add a screenshot of the actual dashboard here after final verification.
+
+<!-- Add dashboard screenshot here when available -->
+
+## Repository Structure
+
+```text
+Olist--ecommerce-analytics/
+│
+├── data/
+│   ├── olist_clean.zip
+│   └
