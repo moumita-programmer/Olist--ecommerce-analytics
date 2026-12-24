@@ -1,63 +1,67 @@
 # Olist E-Commerce Analytics
 
-**Exploring sales, customer behaviour, delivery performance and seller activity through data analysis.**
+**A Data Analytics Project Exploring Sales, Customer Behaviour, Delivery Performance & Seller Activity**
 
 ## Project Overview
 
-This project focuses on analysing the Brazilian Olist e-commerce dataset to understand different aspects of an online retail business.
+This project explores the Brazilian Olist E-Commerce dataset to understand how an online retail business performs across sales, products, customers, payments, deliveries, and sellers.
 
-I used Python and SQL to clean and explore the data, examine sales patterns, study delivery performance, and analyse customer reviews and seller activity.
+Using Python, Pandas, SQLite, and SQL, I worked with real-world e-commerce data to clean, analyse, and extract meaningful business insights.
 
-The idea behind this project was to work with a real-world dataset and practise how data can be used to answer practical business questions.
+The project also includes an interactive dashboard built with HTML, CSS, and Plotly to present key findings visually.
 
 ## Project Objectives
 
-- Understand overall order and sales performance.
+- Analyse overall sales and order performance.
 - Explore monthly revenue trends.
-- Identify popular product categories and customer locations.
-- Examine delivery delays and order status.
-- Analyse payment methods and customer review scores.
-- Compare seller performance using SQL joins.
+- Identify top-performing product categories.
+- Understand customer distribution across Brazilian states.
+- Examine delivery performance and customer review scores.
+- Analyse payment methods.
+- Evaluate seller performance using SQL JOIN operations.
 
 ## Dataset
 
 **Source:** Brazilian E-Commerce Public Dataset by Olist
 
-The project uses the cleaned dataset containing **99,441 order records**, along with separate order-item and seller tables for additional SQL analysis.
+The project uses a cleaned dataset containing **99,441 order records**, along with separate order-item and seller tables for additional SQL analysis.
 
-The original dataset contains information about orders, customers, products, sellers, payments, reviews and deliveries.
+The original dataset includes information about orders, customers, products, sellers, payments, reviews, and deliveries.
 
 ## Tools & Technologies
 
-| Tool | Purpose |
+| Technology | Purpose |
 |---|---|
 | Python | Data analysis |
 | Pandas | Data cleaning and manipulation |
 | SQLite | Database management |
-| SQL | Querying and analysis |
+| SQL | Business queries and analysis |
 | Matplotlib & Seaborn | Data visualization |
 | Jupyter Notebook | Analysis workflow |
-| Plotly | Interactive dashboard charts |
-| HTML, CSS & JavaScript | Dashboard design and interactivity |
+| Plotly | Interactive charts |
+| HTML & CSS | Dashboard structure and styling |
+| JavaScript | Dashboard chart rendering |
 
 ## Analysis Performed
 
 ### 1. Data Preparation
 - Loaded and inspected the dataset.
-- Checked data structure and missing values.
+- Examined data structure and missing values.
 - Prepared a cleaned dataset for analysis.
+- Stored data in SQLite for SQL-based analysis.
 
 ### 2. Exploratory Data Analysis
-- Examined order and sales patterns.
-- Analysed monthly revenue.
-- Explored product categories and customer states.
+- Analysed order and sales patterns.
+- Explored monthly revenue trends.
+- Identified leading product categories.
+- Examined customer distribution by state.
 - Investigated delivery performance and customer reviews.
 
 ### 3. SQL Analysis
-Used SQLite to answer business-related questions through SQL queries, including:
+Used SQLite to answer business questions through SQL queries, including:
 
 - Monthly revenue analysis
-- Top-performing product categories
+- Top product categories
 - Sales by customer state
 - Order status analysis
 - Payment method analysis
@@ -67,26 +71,33 @@ Used SQLite to answer business-related questions through SQL queries, including:
 
 ## Seller Performance Analysis
 
-One part of the project involved joining the order-item, seller and cleaned order tables.
+I joined the order-item, seller, and cleaned order tables to evaluate seller activity.
 
-The analysis calculated:
+The analysis included:
 - Number of distinct orders per seller
 - Total items sold
 - Total sales value
 - Average item price
 
-The query was used to identify the top 10 sellers by total sales.
+The results were used to identify the top 10 sellers by total sales.
 
 ## Dashboard Preview
 
-The dashboard files are maintained in the `dashboard/` folder.
+The project includes an interactive dashboard presenting:
 
-**Dashboard screenshot:** Add a screenshot of the actual dashboard here after final verification.
+- Overall business KPIs
+- Monthly Revenue Trend
+- Top 10 Product Categories
+- Top 10 States by Orders
+- Delivery Performance vs. Average Review Score
+- Payment Method Analysis
+- Customer Segmentation
 
-<!-- Add dashboard screenshot here when available -->
+**[Open Dashboard](dashboard/dashboard.html)**
+
+*Dashboard screenshot can be added in the `images/` folder.*
 
 ## Repository Structure
-
 
 ```text
 Olist--ecommerce-analytics/
@@ -129,3 +140,18 @@ Olist--ecommerce-analytics/
 ├── README.md
 └── Copy_of_Olist_Analysis.ipynb
 ```
+
+## Key Learning Outcomes
+
+Through this project, I practised:
+
+- Working with real-world datasets.
+- Data cleaning and exploratory analysis.
+- Writing SQL queries and JOIN operations.
+- Using SQLite for structured data analysis.
+- Creating interactive data visualizations.
+- Presenting analytical findings through a dashboard.
+
+## Project Status
+
+The data analysis, SQL work, and dashboard have been developed as part of this project. Further improvements and documentation may be added.
