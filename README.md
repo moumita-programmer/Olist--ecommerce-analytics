@@ -137,6 +137,8 @@ The project includes an interactive dashboard designed to present key business m
 
 **[View Interactive Dashboard](dashboard/dashboard.html)**
 
+![Olist E-Commerce Analytics Dashboard](images/olist-dashboard.png)
+
 The dashboard is available in the `dashboard/` folder.
 
 ## Repository Structure
