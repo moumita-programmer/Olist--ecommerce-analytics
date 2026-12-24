@@ -83,7 +83,7 @@ WITH order_summary AS (
 SELECT *
 FROM order_summary
 ORDER BY total_orders DESC;
--- 9. Top 10 Sellers by Sales (JOIN)
+-- QUERY 9: Top 10 Sellers by Sales Using JOIN
 SELECT
     oi.seller_id,
     COUNT(DISTINCT oi.order_id) AS total_orders,
