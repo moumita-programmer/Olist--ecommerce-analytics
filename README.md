@@ -37,6 +37,8 @@ The original dataset contains information about orders, customers, products, sel
 | SQL | Querying and analysis |
 | Matplotlib & Seaborn | Data visualization |
 | Jupyter Notebook | Analysis workflow |
+| Plotly | Interactive dashboard charts |
+| HTML, CSS & JavaScript | Dashboard design and interactivity |
 
 ## Analysis Performed
 
